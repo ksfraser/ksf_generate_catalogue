@@ -26,7 +26,7 @@ We need a way within FA to indicate the master product + the variations.
 
 **Children:** _none_
 
-**Related:** `ksf_FA_Woocommerce/ProjectDcs/UC-WOO-030-variations.md` ([#0000083](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=83))
+**Related:** `ksf_FA_Woocommerce/ProjectDcs/UC-WOO-029-push-variation-products-to-woo.md` (was UC-WOO-030, merged; [#0000083](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=83))
 
 ## Source & traceability
 
