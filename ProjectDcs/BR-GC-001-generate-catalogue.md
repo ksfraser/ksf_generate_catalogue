@@ -32,6 +32,10 @@ Co-ordinate code with stock check sheets.
 
 ## Relationships
 
+**Tests:** UAT-GC-001, UAT-GC-025
+
+**Use Cases:** `ksf_generate_catalogue/ProjectDcs/UC-GC-001-001-generate-the-product-catalogue.md`, `ksf_generate_catalogue/ProjectDcs/UC-GC-025-stock-check-sheets-print-barcodes.md`
+
 **Parent:** _none (root requirement)_
 
 **Children:** `ksf_generate_catalogue/ProjectDcs/BR-GC-003-generate-catalogue-labels-for-multiple-po-deliveries.md` ([#0002483](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=2483)), `ksf_generate_catalogue/ProjectDcs/BR-GC-004-generate-catalogue-create-pdf-of-the-labels.md` ([#0002488](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=2488)), `ksf_generate_catalogue/ProjectDcs/BR-GC-005-generate-catalogue-woocommerce.md` ([#0002573](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=2573)), `ksf_generate_catalogue/ProjectDcs/BR-GC-021-generate-catalogue-create-pdf-of-the-labels-thermal-printer.md` ([#0003218](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=3218))

@@ -22,6 +22,10 @@ If so, can we use the report module to generate appropriate labels for products?
 
 ## Relationships
 
+**Tests:** UAT-GC-004
+
+**Use Cases:** `ksf_generate_catalogue/ProjectDcs/UC-GC-004-001-render-label-pdfs.md`
+
 **Parent:** `ksf_generate_catalogue/ProjectDcs/BR-GC-001-generate-catalogue.md` ([#0000041](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=41))
 
 **Children:** _none_

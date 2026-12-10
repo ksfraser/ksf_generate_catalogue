@@ -22,6 +22,10 @@ Extend Square Export to include extra columns
 
 ## Relationships
 
+**Tests:** UAT-GC-002
+
+**Use Cases:** `ksf_generate_catalogue/ProjectDcs/UC-GC-002-001-extend-square-export-columns.md`
+
 **Parent:** _none (root requirement)_
 
 **Children:** `ksf_FA_Square/ProjectDcs/BR-SQ-002-new-columns-in-csv-item-type.md` ([#0002813](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=2813)), `ksf_generate_catalogue/ProjectDcs/BR-GC-006-extend-square-export-token.md` ([#0002818](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=2818)), `ksf_generate_catalogue/ProjectDcs/BR-GC-009-extend-square-export-sales-dates-and-prices.md` ([#0002833](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=2833)), `ksf_generate_catalogue/ProjectDcs/BR-GC-010-extend-square-export-seo-values.md` ([#0002838](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=2838)), `ksf_generate_catalogue/ProjectDcs/BR-GC-011-extend-square-export-non-unique-product-titles.md` ([#0002843](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=2843)), `ksf_generate_catalogue/ProjectDcs/BR-GC-015-square-export-variations.md` ([#0002993](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=2993))

@@ -14,6 +14,10 @@ Create a CSV with data for use in other programs
 
 ## Relationships
 
+**Tests:** UAT-GC-022
+
+**Use Cases:** `ksf_generate_catalogue/ProjectDcs/UC-GC-022-001-generate-csv-for-one-sku-or-item.md`
+
 **Parent:** `ksf_generate_catalogue/ProjectDcs/BR-GC-005-generate-catalogue-woocommerce.md` ([#0002573](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=2573))
 
 **Children:** `ksf_generate_catalogue/ProjectDcs/BR-GC-023-generate-catalogue-generate-csv-generate-for-1-sku.md` ([#0003228](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=3228)), `ksf_generate_catalogue/ProjectDcs/BR-GC-024-generate-catalogue-generate-csv-generate-for-item.md` ([#0003233](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=3233))

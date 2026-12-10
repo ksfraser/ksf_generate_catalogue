@@ -58,6 +58,10 @@ Hound dog, denim skirt, pickup truck, vampire bat
 
 ## Relationships
 
+**Tests:** UAT-GC-005
+
+**Use Cases:** `ksf_generate_catalogue/ProjectDcs/UC-GC-005-001-publish-catalogue-to-woocommerce.md`
+
 **Parent:** _none (root requirement)_
 
 **Children:** _none_

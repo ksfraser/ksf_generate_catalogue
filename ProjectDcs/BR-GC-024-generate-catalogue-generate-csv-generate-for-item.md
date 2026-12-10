@@ -22,6 +22,10 @@ From the ITEMS screen, have a button to create the sku file
 
 ## Relationships
 
+**Tests:** UAT-GC-022
+
+**Use Cases:** `ksf_generate_catalogue/ProjectDcs/UC-GC-022-001-generate-csv-for-one-sku-or-item.md`
+
 **Parent:** `ksf_generate_catalogue/ProjectDcs/BR-GC-022-generate-catalogue-generate-csv.md` ([#0003223](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=3223))
 
 **Children:** _none_

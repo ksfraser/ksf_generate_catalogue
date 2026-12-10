@@ -14,6 +14,10 @@ Lastoid was being set to delivery_no (the first selected) rather than last_deliv
 
 ## Relationships
 
+**Tests:** UAT-GC-003
+
+**Use Cases:** `ksf_generate_catalogue/ProjectDcs/UC-GC-003-001-generate-labels-for-multiple-deliveries.md`
+
 **Parent:** _none (root requirement)_
 
 **Children:** _none_

@@ -1,6 +1,6 @@
 # UC-GC-025 — Stock Check sheets - print barcodes
 
-@BABOK Related: (standalone import — no BR ancestor) — imported from Mantis #0000052
+@BABOK Related: BR-GC-001, BR-GC-004; imported from Mantis #0000052
 Status: Imported (new / open) — needs review
 Module: ksf_generate_catalogue
 Imported as: Use Case (Mantis type: IDEA)
@@ -25,11 +25,14 @@ co-ordinate code with generate catalogue
 
 ## Relationships
 
-**Parent:** _none (root requirement)_
+**Parent:** `ksf_generate_catalogue/ProjectDcs/BR-GC-001-generate-catalogue.md`
 
 **Children:** _none_
 
 **Related:** `ksf_generate_catalogue/ProjectDcs/BR-GC-001-generate-catalogue.md` ([#0000041](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=41))
+
+**Requirements covered:** BR-GC-001, BR-GC-004
+**Tests:** UAT-GC-025
 
 ## Source & traceability
 

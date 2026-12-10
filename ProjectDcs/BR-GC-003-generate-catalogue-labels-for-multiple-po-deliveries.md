@@ -32,6 +32,10 @@ We are grabbing all sequential deliveries between low and high. We are not filte
 
 ## Relationships
 
+**Tests:** UAT-GC-003
+
+**Use Cases:** `ksf_generate_catalogue/ProjectDcs/UC-GC-003-001-generate-labels-for-multiple-deliveries.md`
+
 **Parent:** `ksf_generate_catalogue/ProjectDcs/BR-GC-001-generate-catalogue.md` ([#0000041](https://fhsws002.ksfraser.com/infra/software-devel/mantis/view.php?id=41))
 
 **Children:** _none_

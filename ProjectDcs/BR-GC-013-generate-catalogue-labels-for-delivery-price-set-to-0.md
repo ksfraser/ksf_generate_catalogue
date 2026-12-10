@@ -14,6 +14,10 @@ The price is being set to 0 for all products.
 
 ## Relationships
 
+**Tests:** UAT-GC-003
+
+**Use Cases:** `ksf_generate_catalogue/ProjectDcs/UC-GC-003-001-generate-labels-for-multiple-deliveries.md`
+
 **Parent:** _none (root requirement)_
 
 **Children:** _none_
